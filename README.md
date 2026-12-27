@@ -2,9 +2,9 @@
 
 # Abdul Harish Khan
 
-### Full Stack Developer | React, Node.js, Express, MySQL
+### Software Developer | Full Stack & Backend | React, Node.js, Express, PostgreSQL
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Full+Stack+Web+Developer;MERN+Stack+Engineer;10%2B+Users+Served;Building+Scalable+Solutions)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=500&lines=Full+Stack+Web+Developer;Building+REST+APIs+and+Backend+Services;500%2B+Users+Supported;Exploring+Generative+AI+and+LLM+Agents)](https://git.io/typing-svg)
 
 <p align="center">
   <a href="https://linkedin.com/in/abdul-harish-khan"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -27,27 +27,26 @@ const abdulHarish = {
     location: "Hyderabad, India",
     education: "BTech CSE @ CMR Engineering College",
     graduationYear: 2026,
-    cgpa: 8.26,
-    currentRole: "Freelance Full-Stack Developer",
-    previousRole: "Software Developer Intern @ BlackBucks Groups",
-    
-    expertise: {
-        frontend: ["React.js", "TypeScript", "Tailwind CSS", "Bootstrap"],
-        backend: ["Node.js", "Express.js", "RESTful APIs", "Socket.io"],
-        databases: ["MongoDB", "MySQL", "PostgreSQL"],
-        cloud: ["AWS", "Netlify", "Docker"],
-        testing: ["Jest", "Unit Testing", "Integration Testing"]
-    },
-    
-    achievements: [
-        "Built apps serving 500+ concurrent users",
-        "Reduced API response time by 30%",
-        "IIT Hyderabad Hackathon Finalist (Top 17/200+)",
-        "85% code coverage with automated testing"
+    cgpa: 8.21,
+    previousRoles: [
+        "Software Developer Intern @ Devbox Software",
+        "Full Stack Developer Intern @ BlackBucks Groups"
     ],
-    
-    currentlyLearning: ["System Design", "Microservices", "Cloud Architecture"],
-    funFact: "I can optimize your database queries faster than you can say MongoDB! 🚀"
+
+    expertise: {
+        languages: ["Python", "Java", "C", "C++"],
+        frontend: ["React.js", "Next.js", "Angular", "HTML5", "CSS3"],
+        backend: ["Node.js", "Express.js", "REST APIs", "Microservices Fundamentals"],
+        databases: ["MongoDB", "MySQL", "PostgreSQL"],
+        aiMl: ["Machine Learning", "NLP", "Generative AI", "LLM Concepts"],
+        tools: ["Git", "GitHub Actions", "Docker", "Postman"],
+        core: ["DSA", "OOP", "DBMS", "Operating Systems", "SDLC"]
+    },
+
+    achievements: [
+        "Developed web apps supporting 500+ users",
+        "Designed 15+ REST APIs, improving response time by 30%"
+    ]
 };
 ```
 
@@ -59,7 +58,7 @@ const abdulHarish = {
   
 ![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=haarish73&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&icon_color=58a6ff&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=haarish73&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff)
+![GitHub Streak](https://streak-stats.demolab.com/?user=haarish73&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff)
 
 ![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=haarish73&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9)
 
@@ -74,54 +73,39 @@ const abdulHarish = {
 
 ---
 
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=haarish73&show_icons=true&theme=tokyonight" height="180"/>
-
-</div>
-
-
-
----
-
 ## 💻 Tech Stack
 
 <div align="center">
 
 ### Languages
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-%2307405e.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 ### Frontend Development
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### Backend Development
-![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101)
+![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 
 ### Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0DB7ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-323330?style=for-the-badge&logo=Jest&logoColor=white)
 
 </div>
 
@@ -139,70 +123,43 @@ const abdulHarish = {
 
 ## 🎯 Featured Projects
 
-<div align="center">
-
 <table>
 <tr>
-<td width="50%">
+<td width="33%" valign="top">
 
-### 🏦 Zerodha Clone - Trading Platform
-[![Repo](https://img.shields.io/badge/GitHub-View_Repository-blue?style=for-the-badge&logo=github)](https://github.com/haarish73)
+### 📋 Task Management System
+[![Live](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge)](https://velozity-dashboard.netlify.app/)
 
-**Tech Stack:** React.js • Node.js • MongoDB • Chart.js
+**Tech Stack:** React.js • Node.js • Express.js • Prisma • PostgreSQL
 
-- 25+ modular React components
-- Real-time financial charts with 5-sec updates
-- JWT authentication with Passport.js
-- 45% faster queries via MongoDB optimization
-
-</td>
-<td width="50%">
-
-### 📚 Project Enrollment System
-[![Repo](https://img.shields.io/badge/GitHub-View_Repository-blue?style=for-the-badge&logo=github)](https://github.com/haarish73)
-
-**Tech Stack:** React.js • Node.js • MongoDB • Socket.io
-
-- Real-time WebSocket notifications
-- Supports 200+ active users
-- Automated batch allocation workflows
-- 60% reduction in manual refresh actions
+- REST APIs for task management
+- Real-time updates with WebSockets
+- API and regression testing
 
 </td>
-</tr>
+<td width="33%" valign="top">
 
-<tr>
-<td width="50%">
+### 🤖 AI LinkedIn Job Search Agent
 
-### 🏨 BookMyStay - Hotel Booking
-[![Repo](https://img.shields.io/badge/GitHub-View_Repository-blue?style=for-the-badge&logo=github)](https://github.com/haarish73)
+**Tech Stack:** Python • Gemini API • MCP • Asyncio
 
-**Tech Stack:** Node.js • Express.js • MongoDB • EJS
-
-- Full CRUD for 5 entities
-- 98% email delivery rate (Nodemailer)
-- Modular Express Router architecture
-- Booking confirmations & cancellations
+- Automates entry-level job discovery
+- Uses a LinkedIn MCP server for job listings
+- Asynchronous tool execution
 
 </td>
-<td width="50%">
+<td width="33%" valign="top">
 
-### 🎓 Madrasa Management System
-[![Repo](https://img.shields.io/badge/GitHub-View_Repository-blue?style=for-the-badge&logo=github)](https://github.com/haarish73)
-[![Live](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge&logo=vercel)](https://github.com/haarish73)
+### 📝 Notes Taking Application
+[![Live](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge)](https://notetakings-app.netlify.app/)
 
-**Tech Stack:** React.js • TypeScript • Bootstrap
-
-- 15+ TypeScript React components
-- Mobile-first responsive design
-- React Hooks state management
-- Supports 5+ screen sizes
+- Backend and REST API integration
+- API-based data handling
+- Debugging and continuous testing
 
 </td>
 </tr>
 </table>
-
-</div>
 
 ---
 
@@ -216,51 +173,34 @@ gantt
     BTech CSE @ CMR College    :2022-06, 2026-06
     section Experience
     BlackBucks Groups Intern   :2025-03, 2025-10
-    Freelance Developer        :2026-01, 2026-02
-    section Achievements
-    IIT Hyderabad Hackathon    :milestone, 2024-09, 0d
-    AWS Certification          :milestone, 2023-07, 0d
-    MERN Stack Certification   :milestone, 2025-10, 0d
+    Devbox Software Intern     :2026-05, 2026-07
 ```
 
 ### 👨‍💻 Experience Highlights
 
-**Software Developer Intern** @ **Devbox Software Pvt. Ltd.** | *May 2026 - July 2026*
-- 🅰️ Built dynamic, responsive web applications using **Angular**
-- 🔗 Integrated and consumed REST APIs within frontend applications
-- 🔐 Implemented authentication & authorization, including login and access control workflows
-- 🧩 Translated UI designs into functional frontend components from project specs
+**Software Developer Intern** @ **Devbox Software Pvt. Ltd.** | *May 2026 - Jul 2026*
+- 🅰️ Developed responsive frontend applications using **Angular**
+- 🔗 Integrated and tested REST APIs
+- 🔐 Implemented authentication and access control features
+- 🛠️ Collaborated on debugging and functionality improvements
 
-**Software Developer Intern** @ **BlackBucks Groups** | *Mar 2025 - Oct 2025*
-- ⚡ Engineered 2 production apps serving **500+ concurrent users** with **99.5% uptime**
-- 🚀 Reduced API response time by **30%** (800ms → 560ms)
-- 🔐 Built role-based access control with JWT for 3 user roles
-- ✅ Achieved **85% code coverage** with 50+ Jest unit tests
-- 📉 Reduced production defects by **35%**
-
-**Freelance Full-Stack Developer** @ **Social Crafts Circle** | *Jan 2026 - Present*
-- 🎨 Delivered custom platform with 3D animations in **1 week**
-- 📱 Optimized performance to maintain **60fps** on mobile
-- 🌐 Deployed on Netlify with SSL & custom domain
-- ⭐ Maintained **100% client satisfaction**
+**Full Stack Developer Intern** @ **BlackBucks Groups** | *Mar 2025 - Oct 2025*
+- ⚡ Developed full-stack apps with Node.js, Express.js, React.js and Next.js, supporting **500+ users**
+- 🚀 Designed **15+ REST APIs**, improving response time by **30%**
+- 🔐 Implemented JWT authentication and authorization
+- 🧪 Performed API testing, debugging and deployment troubleshooting
 
 ---
 
-## 🏅 Certifications & Achievements
+## 🏅 Certifications
 
 <div align="center">
 
-| Certification | Issuer | Year |
-|--------------|--------|------|
-| 🎓 Full Stack Web Development - MERN Stack | Apna College | 2025 |
-| ☁️ AWS Academy Cloud Foundations | AWS | 2023 |
-| ☁️ AWS Academy Cloud Architecting | AWS | 2023 |
-| 🎨 Foundations of User Experience Design | Google (Coursera) | - |
-| 💻 Data Structures & Algorithms with Java | Smart Interviews | - |
-
-### 🏆 Achievements
-- 🥈 **Finalist** - BOSCH x Tinkerers' Lab Hackathon, IIT Hyderabad (Top 17 of 200+ teams)
-- 💻 **CodeChef Profile:** [harishkhan9](https://www.codechef.com/users/harishkhan9)
+| Certification | Issuer |
+|---|---|
+| 🎓 Full Stack Web Development - MERN Stack | Apna College |
+| 💻 Data Structures & Algorithms with Java | Smart Interviews |
+| 🎨 Foundations of UX Design | Google (Coursera) |
 
 </div>
 
@@ -275,11 +215,11 @@ gantt
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/haarish73)
 [![CodeChef](https://img.shields.io/badge/CodeChef-Follow-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/harishkhan9)
 
-### 💡 Open for opportunities in Full-Stack Development roles!
+### 💡 Open for opportunities in Software Developer and Full-Stack roles!
 
 **📍 Location:** Hyderabad, India  
-**🎓 Graduating:** June 2026  
-**💼 Available for:** Full-time roles, Internships, Freelance projects
+**🎓 Graduated:** 2026  
+**💼 Available for:** Full-time roles
 
 </div>
 
